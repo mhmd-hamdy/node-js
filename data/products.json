@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Wireless Keyboard", "category": "peripherals", "price": 49.99, "stock": 12 },
+  { "id": 2, "name": "USB-C Hub", "category": "peripherals", "price": 34.5, "stock": 30 },
+  { "id": 3, "name": "Laptop Stand", "category": "desks", "price": 27, "stock": 8 },
+  { "id": 4, "name": "Desk Lamp", "category": "desks", "price": 39.9, "stock": 0 },
+  { "id": 5, "name": "Noise Cancelling Headphones", "category": "audio", "price": 199, "stock": 4 }
+]
