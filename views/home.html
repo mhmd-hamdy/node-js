@@ -1,11 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home</title>
-</head>
-<body>
-  <h1>Home page</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products API</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        color: #16151a;
+        background: #fbfaf7;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.6rem;
+        letter-spacing: -0.01em;
+      }
+      p.lead {
+        color: #6b6a75;
+        margin: 0 0 28px;
+      }
+      h2 {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #6b6a75;
+        margin: 28px 0 10px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      li {
+        display: flex;
+        gap: 12px;
+        align-items: baseline;
+        padding: 10px 14px;
+        background: #fff;
+        border: 1px solid #e5e2dc;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        font-size: 0.92rem;
+      }
+      .method {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: #4f46e5;
+        min-width: 44px;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.85em;
+        background: #f1efea;
+        padding: 0.1em 0.35em;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Products API</h1>
+      <p class="lead">
+        A small Express JSON API. Every response is JSON, including errors.
+      </p>
+
+      <h2>Endpoints</h2>
+      <ul>
+        <li>
+          <span class="method">GET</span>
+          <a href="/api/products">/api/products</a>
+        </li>
+        <li>
+          <span class="method">GET</span>
+          <a href="/api/products/1">/api/products/:id</a>
+        </li>
+        <li>
+          <span class="method">POST</span>
+          <span>/api/products</span>
+        </li>
+        <li>
+          <span class="method">GET</span>
+          <a href="/api/health">/api/health</a>
+        </li>
+      </ul>
+
+      <h2>Try it</h2>
+      <p>
+        <code>GET /api/products?category=audio&amp;limit=2</code><br />
+        <code>GET /api/products/99</code> returns a 404 with a JSON body.<br />
+        <code>POST /api/products</code> with a bad body returns 400 and a list of field errors.
+      </p>
+    </main>
+  </body>
 </html>
